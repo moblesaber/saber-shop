@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تماس با ما | مبل صابر بهشهر</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Tahoma, 'Segoe UI', sans-serif; background: #f7f5f2; color: #2c2c2c; line-height: 1.8; }
+
+        header { background: #1e2a38; color: #fff; padding: 18px 0; position: sticky; top: 0; z-index: 100; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        header .container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+        header h1 { font-size: 1.3rem; }
+        nav a { color: #ddd; text-decoration: none; margin-right: 20px; font-size: 0.95rem; }
+        nav a:hover, nav a.active { color: #b8860b; }
+
+        .page-title { text-align: center; padding: 50px 0 30px; }
+        .page-title h2 { font-size: 2rem; color: #1e2a38; }
+        .page-title p { color: #777; margin-top: 8px; }
+
+        .contact-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; padding-bottom: 40px; }
+
+        .info-card { background: #1e2a38; color: #fff; border-radius: 14px; padding: 35px 30px; }
+        .info-card h3 { font-size: 1.2rem; margin-bottom: 22px; color: #b8860b; }
+        .info-item { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 20px; }
+        .info-item .icon { font-size: 1.3rem; line-height: 1.4; }
+        .info-item .label { font-size: 0.8rem; color: #9aa6b2; margin-bottom: 2px; }
+        .info-item .value { font-size: 1rem; color: #fff; }
+        .info-item a { color: #fff; text-decoration: none; }
+        .info-item a:hover { color: #b8860b; }
+
+        .form-card { background: #fff; border-radius: 14px; padding: 35px 30px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+        .form-card h3 { font-size: 1.2rem; color: #1e2a38; margin-bottom: 22px; }
+        .form-group { margin-bottom: 18px; }
+        .form-group label { display: block; font-size: 0.88rem; color: #555; margin-bottom: 7px; }
+        .form-group input, .form-group textarea {
+            width: 100%; font-family: inherit; font-size: 0.95rem;
+            padding: 11px 14px; border: 1px solid #ddd; border-radius: 8px;
+            background: #faf9f7; transition: border-color 0.2s, background 0.2s;
+        }
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none; border-color: #b8860b; background: #fff;
+        }
+        .form-group textarea { resize: vertical; min-height: 120px; }
+        .submit-btn {
+            width: 100%; font-family: inherit; font-size: 1rem; cursor: pointer;
+            background: #b8860b; color: #fff; border: none;
+            padding: 13px; border-radius: 8px; transition: background 0.2s;
+        }
+        .submit-btn:hover { background: #a0760a; }
+
+        /* دکمه‌های تماس سریع */
+        .quick-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; padding-bottom: 50px; }
+        .quick-btn {
+            display: flex; align-items: center; justify-content: center; gap: 10px;
+            padding: 18px; border-radius: 12px; text-decoration: none;
+            font-size: 1rem; font-weight: bold; transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .quick-btn:hover { transform: translateY(-3px); box-shadow: 0 6px 18px rgba(0,0,0,0.15); }
+        .quick-btn.call { background: #b8860b; color: #fff; }
+        .quick-btn.insta { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color: #fff; }
+        .quick-btn .ico { font-size: 1.4rem; }
+
+        .map-note { text-align: center; background: #fff; border: 1px dashed #ccc; border-radius: 14px; padding: 40px 20px; margin-bottom: 60px; color: #999; font-size: 0.95rem; }
+
+        footer { text-align: center; padding: 25px 0; color: #888; font-size: 0.85rem; border-top: 1px solid #e0ddd7; }
+
+        @media (max-width: 800px) {
+            .contact-wrap { grid-template-columns: 1fr; }
+            .quick-actions { grid-template-columns: 1fr; }
+            header .container { flex-direction: column; text-align: center; }
+            nav a { margin: 0 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>مبل صابر | بورس لوازم اداری</h1>
+            <nav>
+                <a href="index.html">خانه</a>
+                <a href="products.html">محصولات</a>
+                <a href="about.html">درباره ما</a>
+                <a href="contact.html" class="active">تماس</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-title container">
+        <h2>تماس با پشتیبانی</h2>
+        <p>برای مشاوره، هماهنگی بازدید حضوری یا هر سوالی با ما در تماس باشید</p>
+    </section>
+
+    <!-- دکمه‌های تماس سریع -->
+    <div class="container">
+        <div class="quick-actions">
+            <a href="tel:09111593220" class="quick-btn call">
+                <span class="ico">📞</span> تماس تلفنی
+            </a>
+            <a href="https://instagram.com/moble_saber1380" target="_blank" class="quick-btn insta">
+                <span class="ico">📷</span> دایرکت اینستاگرام
+            </a>
+        </div>
+    </div>
+
+    <main class="container">
+        <div class="contact-wrap">
+
+            <!-- اطلاعات تماس -->
+            <div class="info-card">
+                <h3>راه‌های ارتباطی</h3>
+
+                <div class="info-item">
+                    <div class="icon">📞</div>
+                    <div>
+                        <div class="label">شماره تماس</div>
+                        <div class="value"><a href="tel:09111593220">09111593220</a></div>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="icon">💬</div>
+                    <div>
+                        <div class="label">واتساپ</div>
+                        <div class="value"><a href="https://wa.me/989111593220" target="_blank">پیام در واتساپ</a></div>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="icon">📷</div>
+                    <div>
+                        <div class="label">اینستاگرام</div>
+                        <div class="value"><a href="https://instagram.com/moble_saber1380" target="_blank">@moble_saber1380</a></div>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="icon">📍</div>
+                    <div>
+                        <div class="label">آدرس فروشگاه</div>
+                        <div class="value">مازندران، بهشهر، مقابل ترمینال ساری، جنب فروشگاه مبل ایده‌آل</div>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="icon">🕘</div>
+                    <div>
+                        <div class="label">ساعات کاری</div>
+                        <div class="value">نوبت صبح: ۹ تا ۱۳<br>نوبت عصر: ۱۶ تا ۲۱</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- فرم تماس -->
+            <div class="form-card">
+                <h3>ارسال پیام</h3>
+                <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <div class="form-group">
+                        <label for="name">نام و نام خانوادگی</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">شماره تماس</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="msg">پیام شما</label>
+                        <textarea id="msg" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">ارسال پیام</button>
+                </form>
+            </div>
+
+        </div>
+
+        <div class="map-note">
+            📍 جای نقشه گوگل مپ — بعداً کدش رو اینجا می‌ذاریم
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            © ۱۴۰۴ مبل صابر | بورس لوازم اداری — بهشهر، مازندران
+        </div>
+    </footer>
+
+</body>
+</html>

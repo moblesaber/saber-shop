@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>درباره ما | مبل صابر بهشهر</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Tahoma, 'Segoe UI', sans-serif; background: #f7f5f2; color: #2c2c2c; line-height: 2; }
+
+        header { background: #1e2a38; color: #fff; padding: 18px 0; position: sticky; top: 0; z-index: 100; }
+        .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+        header .container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; max-width: 1100px; }
+        header h1 { font-size: 1.3rem; }
+        nav a { color: #ddd; text-decoration: none; margin-right: 20px; font-size: 0.95rem; }
+        nav a:hover, nav a.active { color: #b8860b; }
+
+        .page-title { text-align: center; padding: 50px 0 20px; }
+        .page-title h2 { font-size: 2rem; color: #1e2a38; }
+        .page-title p { color: #777; margin-top: 8px; }
+
+        .slogan-box {
+            text-align: center; background: linear-gradient(135deg, #1e2a38, #2f4054);
+            color: #fff; border-radius: 14px; padding: 40px 25px; margin-bottom: 30px;
+        }
+        .slogan-box .big { font-size: 1.6rem; color: #b8860b; font-weight: bold; margin-bottom: 8px; }
+        .slogan-box .small { font-size: 0.95rem; color: #cfd6dd; }
+
+        .about-box { background: #fff; border-radius: 14px; padding: 40px 35px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); margin-bottom: 30px; }
+        .about-box h3 { color: #1e2a38; font-size: 1.25rem; margin-bottom: 15px; border-right: 4px solid #b8860b; padding-right: 12px; }
+        .about-box p { color: #555; font-size: 0.98rem; margin-bottom: 14px; }
+
+        /* بخش برند */
+        .brand-highlight {
+            display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
+            background: #fff; border-radius: 14px; padding: 30px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06); margin-bottom: 30px;
+            border-right: 5px solid #b8860b;
+        }
+        .brand-highlight .badge-icon { font-size: 2.5rem; }
+        .brand-highlight .brand-text h4 { color: #1e2a38; font-size: 1.15rem; margin-bottom: 5px; }
+        .brand-highlight .brand-text p { color: #666; font-size: 0.92rem; }
+
+        .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 18px; margin: 25px 0 40px; }
+        .stat { background: #1e2a38; color: #fff; border-radius: 12px; padding: 25px 15px; text-align: center; }
+        .stat .num { font-size: 1.8rem; color: #b8860b; font-weight: bold; }
+        .stat .label { font-size: 0.85rem; color: #cfd6dd; margin-top: 5px; }
+
+        footer { text-align: center; padding: 25px 0; color: #888; font-size: 0.85rem; border-top: 1px solid #e0ddd7; margin-top: 40px; }
+
+        @media (max-width: 600px) {
+            header .container { flex-direction: column; text-align: center; }
+            nav a { margin: 0 10px; }
+            .about-box { padding: 28px 22px; }
+            .brand-highlight { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>مبل صابر | بورس لوازم اداری</h1>
+            <nav>
+                <a href="index.html">خانه</a>
+                <a href="products.html">محصولات</a>
+                <a href="about.html" class="active">درباره ما</a>
+                <a href="contact.html">تماس</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-title">
+            <h2>درباره ما</h2>
+            <p>با مبل صابر و بورس لوازم اداری بهشهر بیشتر آشنا شوید</p>
+        </section>
+
+        <!-- شعار -->
+        <div class="slogan-box">
+            <div class="big">« بهترین‌ها را با ما تجربه کنید » ✨</div>
+            <div class="small">از سال ۱۳۸۰ در کنار شما در بهشهر و مازندران</div>
+        </div>
+
+        <!-- معرفی -->
+        <div class="about-box">
+            <h3>ما کی هستیم؟</h3>
+            <p>فروشگاه <strong>مبل صابر</strong> از سال <strong>۱۳۸۰</strong> فعالیت خود را در شهرستان <strong>بهشهر، مازندران</strong> آغاز کرده و با بیش از دو دهه تجربه، به یکی از معتبرترین مراجع <strong>بورس مبلمان</strong> و لوازم اداری در منطقه تبدیل شده است.</p>
+            <p>ما باور داریم که خرید مبلمان اداری یک سرمایه‌گذاری بلندمدت است؛ به همین دلیل تمرکزمان روی کیفیت متریال، دوام و راحتی محصولات است.</p>
+        </div>
+
+        <!-- برند نیلپر -->
+        <div class="brand-highlight">
+            <div class="badge-icon">🏆</div>
+            <div class="brand-text">
+                <h4>نماینده رسمی نیلپر در بهشهر</h4>
+                <p>عرضه محصولات برندهای معتبر حوزه مبلمان و تجهیزات اداری</p>
+            </div>
+        </div>
+
+        <!-- چرا ما -->
+        <div class="about-box">
+            <h3>چرا مبل صابر؟</h3>
+            <p>✅ <strong>بیش از ۲۰ سال سابقه:</strong> از سال ۱۳۸۰ در خدمت هم‌شهریان بهشهر و استان مازندران.</p>
+            <p>✅ <strong>نماینده رسمی نیل‌پر:</strong> عرضه محصولات با ضمانت اصالت و کیفیت.</p>
+            <p>✅ <strong>قیمت شفاف:</strong> قیمت همه محصولات به‌صورت آنلاین قابل مشاهده است.</p>
+            <p>✅ <strong>بازدید حضوری:</strong> قبل از خرید از نزدیک محصولات را ببینید و با خیال راحت انتخاب کنید.</p>
+            <p>✅ <strong>مشاوره تخصصی:</strong> تیم پشتیبانی ما آماده راهنمایی شما در انتخاب درست است.</p>
+        </div>
+
+        <!-- آمار -->
+        <div class="stats">
+            <div class="stat">
+                <div class="num">+۲۰</div>
+                <div class="label">سال تجربه</div>
+            </div>
+            <div class="stat">
+                <div class="num">۱۳۸۰</div>
+                <div class="label">سال تأسیس</div>
+            </div>
+            <div class="stat">
+                <div class="num">+۱۰۰۰</div>
+                <div class="label">مشتری راضی</div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            © ۱۴۰۴ مبل صابر | بورس لوازم اداری — بهشهر، مازندران
+        </div>
+    </footer>
+
+</body>
+</html>

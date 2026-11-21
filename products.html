@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="محصولات مبل صابر بهشهر — مبلمان اداری، میز مدیریت، صندلی اداری و جلو مبلی با قیمت شفاف">
+    <title>محصولات | مبل صابر بهشهر</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Tahoma, 'Segoe UI', sans-serif; background: #f7f5f2; color: #2c2c2c; line-height: 1.8; }
+
+        header { background: #1e2a38; color: #fff; padding: 18px 0; position: sticky; top: 0; z-index: 100; }
+        .container { max-width: 1150px; margin: 0 auto; padding: 0 20px; }
+        header .container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+        header h1 { font-size: 1.3rem; }
+        nav a { color: #ddd; text-decoration: none; margin-right: 20px; font-size: 0.95rem; }
+        nav a:hover, nav a.active { color: #b8860b; }
+
+        .page-title { text-align: center; padding: 50px 0 25px; }
+        .page-title h2 { font-size: 2rem; color: #1e2a38; }
+        .page-title p { color: #777; margin-top: 8px; }
+
+        /* فیلتر */
+        .filters { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; padding-bottom: 30px; }
+        .filters button {
+            font-family: inherit; font-size: 0.9rem; cursor: pointer;
+            background: #fff; color: #1e2a38; border: 1px solid #ddd;
+            padding: 9px 22px; border-radius: 30px; transition: all 0.2s;
+        }
+        .filters button:hover { border-color: #b8860b; color: #b8860b; }
+        .filters button.active { background: #1e2a38; color: #fff; border-color: #1e2a38; }
+
+        /* گرید محصولات */
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 25px; padding-bottom: 50px; }
+
+        .card {
+            background: #fff; border-radius: 14px; overflow: hidden;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06); transition: transform 0.25s, box-shadow 0.25s;
+            display: flex; flex-direction: column;
+        }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
+
+        .card-img-box {
+            height: 210px; width: 100%; background: #e8e3db; position: relative; overflow: hidden;
+        }
+        .card-img-box img {
+            width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s;
+        }
+        .card:hover .card-img-box img {
+            transform: scale(1.06);
+        }
+
+        .badge {
+            position: absolute; top: 12px; right: 12px; z-index: 10;
+            background: #b8860b; color: #fff; font-size: 0.7rem;
+            padding: 4px 10px; border-radius: 20px;
+        }
+
+        .card-body { padding: 18px 18px 20px; flex-grow: 1; display: flex; flex-direction: column; }
+        .card-body h3 { font-size: 1.05rem; color: #1e2a38; margin-bottom: 5px; }
+        .card-body .cat { font-size: 0.78rem; color: #999; margin-bottom: 12px; }
+        .card-body .price { font-size: 1.1rem; font-weight: bold; color: #b8860b; margin-top: auto; }
+        .card-body .price span { font-size: 0.78rem; font-weight: normal; color: #888; }
+
+        .card-body .call-btn {
+            display: block; text-align: center; margin-top: 14px;
+            background: #f0ece6; color: #1e2a38; text-decoration: none;
+            padding: 10px; border-radius: 8px; font-size: 0.88rem;
+            transition: background 0.2s;
+        }
+        .card-body .call-btn:hover { background: #1e2a38; color: #fff; }
+
+        /* نوار تماس پایین */
+        .contact-note {
+            text-align: center; background: #1e2a38; color: #fff;
+            border-radius: 14px; padding: 40px 25px; margin-bottom: 60px;
+        }
+        .contact-note h3 { font-size: 1.3rem; margin-bottom: 10px; }
+        .contact-note p { color: #cfd6dd; margin-bottom: 22px; font-size: 0.95rem; }
+        .btn {
+            display: inline-block; background: #b8860b; color: #fff;
+            padding: 13px 32px; border-radius: 8px; text-decoration: none;
+            font-size: 1rem; transition: background 0.2s;
+        }
+        .btn:hover { background: #a0760a; }
+
+        /* فوتر */
+        footer { text-align: center; padding: 35px 0; color: #888; font-size: 0.88rem; border-top: 1px solid #e0ddd7; }
+        footer .brand-footer { font-weight: bold; color: #1e2a38; font-size: 1rem; margin-bottom: 12px; }
+        footer a { color: #b8860b; text-decoration: none; }
+        footer a:hover { text-decoration: underline; }
+
+        @media (max-width: 600px) {
+            header .container { flex-direction: column; text-align: center; }
+            nav a { margin: 0 8px; font-size: 0.85rem; }
+            .page-title h2 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>مبل صابر | بورس لوازم اداری</h1>
+            <nav>
+                <a href="index.html">خانه</a>
+                <a href="products.html" class="active">محصولات</a>
+                <a href="about.html">درباره ما</a>
+                <a href="contact.html">تماس</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-title container">
+        <h2>محصولات اداری ما</h2>
+        <p>برای مشاهده حضوری و خرید، با ما تماس بگیرید یا دایرکت اینستاگرام پیام دهید</p>
+    </section>
+
+    <!-- فیلترهای جدید مخصوص لوازم اداری -->
+    <div class="filters container">
+        <button class="active" data-filter="all">همه</button>
+        <button data-filter="chair">صندلی اداری</button>
+        <button data-filter="desk">میز اداری</button>
+        <button data-filter="sofa">مبلمان اداری</button>
+    </div>
+
+    <main class="container">
+        <div class="grid" id="productGrid">
+
+            <!-- محصول ۱: صندلی مدیریتی -->
+            <div class="card" data-cat="chair">
+                <div class="card-img-box">
+                    <span class="badge">پرفروش</span>
+                    <img src="images/chair-a.jpg" alt="صندلی مدیریتی مدل A">
+                </div>
+                <div class="card-body">
+                    <h3>صندلی مدیریتی مدل A</h3>
+                    <div class="cat">صندلی اداری</div>
+                    <div class="price">۱۲٫۵۰۰٫۰۰۰ <span>تومان</span></div>
+                    <a href="contact.html" class="call-btn">تماس برای خرید</a>
+                </div>
+            </div>
+
+            <!-- محصول ۲: میز مدیریت -->
+            <div class="card" data-cat="desk">
+                <div class="card-img-box">
+                    <img src="images/desk-m.jpg" alt="میز مدیریت">
+                </div>
+                <div class="card-body">
+                    <h3>میز مدیریت</h3>
+                    <div class="cat">میز اداری</div>
+                    <div class="price">۲۸٫۰۰۰٫۰۰۰ <span>تومان</span></div>
+                    <a href="contact.html" class="call-btn">تماس برای خرید</a>
+                </div>
+            </div>
+
+            <!-- محصول ۳: میز کنفرانس -->
+            <div class="card" data-cat="desk">
+                <div class="card-img-box">
+                    <img src="images/desk-6.jpg" alt="میز کنفرانس ۶ نفره">
+                </div>
+                <div class="card-body">
+                    <h3>میز کنفرانس ۶ نفره</h3>
+                    <div class="cat">میز اداری</div>
+                    <div class="price">۴۵٫۰۰۰٫۰۰۰ <span>تومان</span></div>
+                    <a href="contact.html" class="call-btn">تماس برای خرید</a>
+                </div>
+            </div>
+
+            <!-- محصول ۴: صندلی کارمندی -->
+            <div class="card" data-cat="chair">
+                <div class="card-img-box">
+                    <span class="badge">جدید</span>
+                    <img src="images/chair-office.jpg" alt="صندلی کارمندی چرخ‌دار">
+                </div>
+                <div class="card-body">
+                    <h3>صندلی کارمندی چرخ‌دار</h3>
+                    <div class="cat">صندلی اداری</div>
+                    <div class="price">۸٫۹۰۰٫۰۰۰ <span>تومان</span></div>
+                    <a href="contact.html" class="call-btn">تماس برای خرید</a>
+                </div>
+            </div>
+
+            <!-- محصول ۵: مبل اداری / جلو مبلی -->
+            <div class="card" data-cat="sofa">
+                <div class="card-img-box">
+                    <img src="images/sofa-office.jpg" alt="مبل اداری و جلو مبلی">
+                </div>
+                <div class="card-body">
+                    <h3>مبل اداری (جلو مبلی) تک نفره</h3>
+                    <div class="cat">مبلمان اداری</div>
+                    <div class="price">۱۴٫۲۰۰٫۰۰۰ <span>تومان</span></div>
+                    <a href="contact.html" class="call-btn">تماس برای خرید</a>
+                </div>
+            </div>
+
+            <!-- محصول ۶: کمد و فایل اداری -->
+            <div class="card" data-cat="desk">
+                <div class="card-img-box">
+                    <img src="images/cabinet.jpg" alt="کمد و فایل اداری">
+                </div>
+                <div class="card-body">
+                    <h3>کمد و فایل اداری</h3>
+                    <div class="cat">میز و تجهیزات اداری</div>
+                    <div class="price">۱۸٫۵۰۰٫۰۰۰ <span>تومان</span></div>
+                    <a href="contact.html" class="call-btn">تماس برای خرید</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="contact-note">
+            <h3>خرید به صورت حضوری</h3>
+            <p>برای هماهنگی، مشاهده از نزدیک و مشاوره رایگان با ما تماس بگیرید یا دایرکت اینستاگرام پیام دهید.</p>
+            <a href="contact.html" class="btn">تماس با پشتیبانی</a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="brand-footer">مبل صابر | بورس لوازم اداری</div>
+            <div>📍 مازندران، بهشهر، مقابل ترمینال ساری، جنب فروشگاه مبل ایده‌آل</div>
+            <div style="margin-top:8px;">
+                📞 <a href="tel:09111593220">09111593220</a> &nbsp;|&nbsp;
+                📷 <a href="https://instagram.com/moble_saber1380" target="_blank">@moble_saber1380</a>
+            </div>
+            <div style="margin-top:8px;">🕘 صبح: ۹ تا ۱۳ — عصر: ۱۶ تا ۲۱</div>
+            <div style="margin-top:14px; color:#aaa; font-size:0.8rem;">© ۱۴۰۴ مبل صابر — تمامی حقوق محفوظ است</div>
+        </div>
+    </footer>
+
+    <script>
+        const buttons = document.querySelectorAll('.filters button');
+        const cards = document.querySelectorAll('#productGrid .card');
+
+        buttons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                buttons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.dataset.filter;
+                cards.forEach(card => {
+                    if (filter === 'all' || card.dataset.cat === filter) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
